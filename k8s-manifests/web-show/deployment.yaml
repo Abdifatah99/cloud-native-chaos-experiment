@@ -1,0 +1,23 @@
+apiVersion: apps/v1
+kind: Deployment
+metadata:
+  name: web-show
+  namespace: default
+  labels:
+    app: web-show
+spec:
+  replicas: 2
+  selector:
+    matchLabels:
+      app: web-show
+  template:
+    metadata:
+      labels:
+        app: web-show
+    spec:
+      containers:
+      - name: web-show
+        image: ghcr.io/chaos-mesh/web-show:latest
+        imagePullPolicy: IfNotPresent
+        ports:
+        - containerPort: 8081

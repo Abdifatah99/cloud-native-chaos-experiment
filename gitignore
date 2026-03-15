@@ -1,0 +1,10 @@
+# PyCharm IDE files
+.idea/
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Report drafts
+*.docx
+*.tmp
